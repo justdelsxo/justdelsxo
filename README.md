@@ -26,13 +26,3 @@ Passionate about representation of women in tech 💜
 <p align="center">
   <code>REST APIs</code> · <code>Microservices</code> · <code>JUnit</code> · <code>Mockito</code> · <code>CI/CD</code>
 </p>
- 
-<p align="center"><b>Data science &amp; machine learning</b></p>
- 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,anaconda&perline=6" alt="Python, scikit-learn, TensorFlow, PyTorch, MySQL, Anaconda">
-</p>
- 
-<p align="center">
-  <code>Machine Learning</code> · <code>pandas</code> · <code>NumPy</code> · <code>Jupyter</code> · <code>Data Analysis</code> · <code>SQL</code>
-</p>
