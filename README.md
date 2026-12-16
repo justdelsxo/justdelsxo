@@ -15,31 +15,24 @@ Passionate about representation of women in tech 💜
  
 ---
  
-### 🛠️ Tech stack
+<h3 align="center">Tech stack</h3>
  
-**Backend**
-<br>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
-<img src="https://img.shields.io/badge/REST_APIs-555555?style=for-the-badge" alt="REST APIs">
-<img src="https://img.shields.io/badge/Microservices-555555?style=for-the-badge" alt="Microservices">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<p align="center"><b>Software engineering</b></p>
  
-**Frontend**
-<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,aws,docker,jenkins,githubactions,git&perline=9" alt="Java, Spring, TypeScript, React, AWS, Docker, Jenkins, GitHub Actions, Git">
+</p>
  
-**Testing**
-<br>
-<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit">
-<img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito">
+<p align="center">
+  <code>REST APIs</code> · <code>Microservices</code> · <code>JUnit</code> · <code>Mockito</code> · <code>CI/CD</code>
+</p>
  
-**Cloud & DevOps**
-<br>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<p align="center"><b>Data science &amp; machine learning</b></p>
  
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,anaconda&perline=6" alt="Python, scikit-learn, TensorFlow, PyTorch, MySQL, Anaconda">
+</p>
+ 
+<p align="center">
+  <code>Machine Learning</code> · <code>pandas</code> · <code>NumPy</code> · <code>Jupyter</code> · <code>Data Analysis</code> · <code>SQL</code>
+</p>
